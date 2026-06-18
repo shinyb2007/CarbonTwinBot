@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d7590f48-91be-4b85-8d0e-3a2c83448783" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000055302813" />
+      <entry key="S2" value="1.0086748817756488" />
+      <entry key="S5" value="1.1853224937467284" />
+      <entry key="S10" value="1.7166983680646841" />
+      <entry key="S30" value="3.554134322724742" />
+      <entry key="S60" value="5.601002016744542" />
+      <entry key="M2" value="9.143279258313681" />
+      <entry key="M5" value="18.081411909484753" />
+      <entry key="M10" value="27.18635277234511" />
+      <entry key="M15" value="33.304113577607374" />
+      <entry key="M30" value="47.33518303916388" />
+      <entry key="H1" value="65.53702626413987" />
+      <entry key="H2" value="82.32082564043863" />
+      <entry key="H4" value="94.08041123058679" />
+      <entry key="D1" value="106.25657581154489" />
+      <entry key="W1" value="108.60123658927138" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="9.877739180782065E-220" />
+      <entry key="MS500" value="1.5809986930137587E-44" />
+      <entry key="S2" value="1.1214178994508475E-11" />
+      <entry key="S5" value="4.270341371139392E-5" />
+      <entry key="S10" value="0.007700278976824752" />
+      <entry key="S30" value="0.350687069330169" />
+      <entry key="S60" value="1.0388413980310263" />
+      <entry key="M2" value="2.125600696999232" />
+      <entry key="M5" value="4.8436065424809165" />
+      <entry key="M10" value="7.5291690323537175" />
+      <entry key="M15" value="8.935935299530279" />
+      <entry key="M30" value="10.80356223292853" />
+      <entry key="H1" value="12.087194822746374" />
+      <entry key="H2" value="12.923450819968455" />
+      <entry key="H4" value="13.423499180219471" />
+      <entry key="D1" value="13.89769855191283" />
+      <entry key="W1" value="13.98521957974343" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.2956797896211853E-15" />
+      <entry key="MS500" value="0.0011808160970483224" />
+      <entry key="S2" value="0.18704695687858322" />
+      <entry key="S5" value="0.6142966317655534" />
+      <entry key="S10" value="1.285721693056118" />
+      <entry key="S30" value="3.594168036702197" />
+      <entry key="S60" value="6.386645634901252" />
+      <entry key="M2" value="11.065658377907017" />
+      <entry key="M5" value="22.758752285731717" />
+      <entry key="M10" value="34.58872086581889" />
+      <entry key="M15" value="42.14014411350431" />
+      <entry key="M30" value="58.078609905327305" />
+      <entry key="H1" value="77.590717654369" />
+      <entry key="H2" value="95.22643251480389" />
+      <entry key="H4" value="107.49466754859834" />
+      <entry key="D1" value="120.15268379571287" />
+      <entry key="W1" value="122.58622763335698" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FGqblLB6O2DK5nOmduPb97N8bZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.clr_picker.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.safe_drive.executor&quot;: &quot;Run&quot;,
+    &quot;Python.silentSpeak.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/shiny/PycharmProjects/innovative&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="innovative" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.10 (opencv_basic)" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="true" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="clr_picker" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="innovative" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../opencv" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../opencv/clr_picker.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.clr_picker" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d7590f48-91be-4b85-8d0e-3a2c83448783" name="Changes" comment="" />
+      <created>1781711826807</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781711826807</updated>
+      <workItem from="1781711827850" duration="2791000" />
+      <workItem from="1781714965670" duration="2165000" />
+      <workItem from="1781798514230" duration="634000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/innovative$safe_drive.coverage" NAME="safe_drive Coverage Results" MODIFIED="1781718232181" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../opencv" />
+    <SUITE FILE_PATH="coverage/new$silentSpeak.coverage" NAME="silentSpeak Coverage Results" MODIFIED="1781714123872" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/innovative$clr_picker.coverage" NAME="clr_picker Coverage Results" MODIFIED="1781716004880" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../opencv" />
+    <SUITE FILE_PATH="coverage/PythonProject$main.coverage" NAME="main Coverage Results" MODIFIED="1781713040644" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>

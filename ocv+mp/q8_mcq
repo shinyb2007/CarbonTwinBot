@@ -1,0 +1,7 @@
+Q8 Answer:
+A → False (OpenCV loads images in BGR format)
+B → True (gray_frame is a single-channel grayscale image, so green color cannot be displayed)
+C → True (cv2.waitKey(1) waits only 1 millisecond and the window closes immediately)
+D → False ((10,10) and (100,100) are top-left and bottom-right coordinates, not center and width-height)
+
+Correct Option: B and C
