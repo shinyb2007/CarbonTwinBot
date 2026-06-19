@@ -10,11 +10,24 @@ def home():
 
 @app.route("/analyze", methods=["POST"])
 def analyze():
+    # Input verification and parsing
+    try:
+        transport = request.form.get("transport", "cycle").lower()
+        distance_str = request.form.get("distance", "0")
+        electricity_str = request.form.get("electricity", "0")
+        food = request.form.get("food", "vegetarian").lower()
 
-    transport = request.form["transport"].lower()
-    distance = int(request.form["distance"])
-    electricity = int(request.form["electricity"])
-    food = request.form["food"].lower()
+        distance = max(0, int(distance_str))
+        electricity = max(0, int(electricity_str))
+    except ValueError:
+        # Graceful fallback for invalid numeric values
+        return """
+        <div style="background:#0f172a; color:white; font-family:sans-serif; padding:50px; text-align:center;">
+            <h2>⚠️ Invalid Simulation Parameters</h2>
+            <p>Please enter valid positive numbers for distance and electricity usage.</p>
+            <a href="/" style="color:#38bdf8; text-decoration:none;">← Return to simulation setup</a>
+        </div>
+        """, 400
 
     carbon_score = 100
 
@@ -64,22 +77,13 @@ def analyze():
         f"with projected emission growth under current operating conditions."
     )
 
-    # Environmental OEE
+    # Environmental OEE calculation
     resource_efficiency = carbon_score
-
-    transport_efficiency = max(
-        0,
-        100 - (distance * 2)
-    )
-
+    transport_efficiency = max(0, 100 - (distance * 2))
     lifestyle_efficiency = 90 if food == "vegetarian" else 70
 
     environmental_oee = round(
-        (
-            resource_efficiency *
-            transport_efficiency *
-            lifestyle_efficiency
-        ) / 10000,
+        (resource_efficiency * transport_efficiency * lifestyle_efficiency) / 10000,
         1
     )
 
@@ -93,6 +97,7 @@ def analyze():
         2
     )
 
+    # Sustainability Optimization Plan Recommendations
     recommendations = []
 
     if transport == "car":
@@ -122,157 +127,21 @@ def analyze():
         "Optimization Priority 6: Monitor sustainability KPIs weekly."
     )
 
-    recommendation_html = "<br>".join(
-        [f"• {item}" for item in recommendations]
+    return render_template(
+        "dashboard.html",
+        carbon_score=carbon_score,
+        status=status,
+        future_emission=future_emission,
+        risk_level=risk_level,
+        prediction=prediction,
+        environmental_oee=environmental_oee,
+        carbon_drift=carbon_drift,
+        transport=transport,
+        distance=distance,
+        electricity=electricity,
+        food=food,
+        recommendations=recommendations
     )
-
-    return f"""
-<!DOCTYPE html>
-<html>
-<head>
-<title>CarbonTwin X Dashboard</title>
-
-<style>
-
-body {{
-    background:#0f172a;
-    color:white;
-    font-family:Segoe UI, sans-serif;
-    padding:30px;
-}}
-
-.dashboard {{
-    max-width:1100px;
-    margin:auto;
-}}
-
-.cards {{
-    display:flex;
-    gap:20px;
-    margin-bottom:20px;
-}}
-
-.card {{
-    flex:1;
-    background:#1e293b;
-    padding:20px;
-    border-radius:15px;
-    text-align:center;
-}}
-
-.main {{
-    background:#1e293b;
-    padding:25px;
-    border-radius:15px;
-}}
-
-h1 {{
-    color:#22c55e;
-}}
-
-a {{
-    color:#38bdf8;
-}}
-
-</style>
-
-</head>
-
-<body>
-
-<div class="dashboard">
-
-<h1>🌍 CarbonTwin X</h1>
-
-<p>
-Industry 4.0 Inspired Personal Sustainability Digital Twin
-</p>
-
-<div class="cards">
-
-<div class="card">
-<h2>{carbon_score}/100</h2>
-<p>Carbon Intelligence Score</p>
-</div>
-
-<div class="card">
-<h2>{status}</h2>
-<p>Digital Twin Status</p>
-</div>
-
-<div class="card">
-<h2>{future_emission} kg</h2>
-<p>Emission Forecast</p>
-</div>
-
-<div class="card">
-<h2>{risk_level}</h2>
-<p>Carbon Risk</p>
-</div>
-
-</div>
-
-<div class="main">
-
-<h2>🤖 Personal Sustainability Digital Twin</h2>
-
-<p>{prediction}</p>
-
-<h2>🏭 Environmental OEE</h2>
-
-<p>
-Overall Environmental Effectiveness:
-<strong>{environmental_oee}%</strong>
-</p>
-
-<p>
-Manufacturing-inspired sustainability metric.
-</p>
-
-<h2>📈 Carbon Drift Detection</h2>
-
-<p>
-Carbon Drift Index:
-<strong>{carbon_drift}</strong>
-</p>
-
-<p>
-Detects abnormal growth in carbon-intensive behaviour.
-</p>
-
-<h2>🔮 Emission Forecast Engine</h2>
-
-<p>
-Predicted Monthly Carbon Load:
-<strong>{future_emission} kg CO₂</strong>
-</p>
-
-<h2>⚙ Sustainability System Inputs</h2>
-
-<p>
-Transport: {transport}<br>
-Distance: {distance} km/day<br>
-Electricity: {electricity} units/day<br>
-Food Habit: {food}
-</p>
-
-<h2>🚀 Sustainability Optimization Plan</h2>
-
-<p>
-{recommendation_html}
-</p>
-
-<br>
-
-<a href="/">← Run New Simulation</a>
-
-</div>
-
-</div>
-
-</body>
-</html>
-"""
 
 
 if __name__ == "__main__":

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarbonTwinBot Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard-container">
+    <header class="dashboard-header">
+        <h1>🌍 CarbonTwinBot</h1>
+        <p class="tagline">Industry 4.0 Inspired Personal Sustainability Digital Twin</p>
+    </header>
+
+    <main class="dashboard-grid">
+        <!-- KPI Cards Grid -->
+        <section class="cards-grid">
+            <div class="kpi-card">
+                <div class="kpi-value">{{ carbon_score }}/100</div>
+                <div class="kpi-label">Carbon Intelligence Score</div>
+            </div>
+            
+            <div class="kpi-card status-{{ status.lower() }}">
+                <div class="kpi-value">{{ status }}</div>
+                <div class="kpi-label">Digital Twin Status</div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-value">{{ future_emission }} kg</div>
+                <div class="kpi-label">Emission Forecast</div>
+            </div>
+
+            <div class="kpi-card risk-{{ risk_level.lower() }}">
+                <div class="kpi-value">{{ risk_level }}</div>
+                <div class="kpi-label">Carbon Risk</div>
+            </div>
+        </section>
+
+        <!-- Detailed Insights Section -->
+        <section class="insights-panel">
+            <div class="insight-block">
+                <h2>🤖 Personal Sustainability Digital Twin</h2>
+                <p class="insight-text">{{ prediction }}</p>
+            </div>
+
+            <div class="insight-grid">
+                <div class="metric-box">
+                    <h2>🏭 Environmental OEE</h2>
+                    <div class="metric-value">{{ environmental_oee }}%</div>
+                    <p class="metric-desc">Overall Environmental Effectiveness measures how close you are to your theoretical sustainability limit.</p>
+                </div>
+
+                <div class="metric-box">
+                    <h2>📈 Carbon Drift Detection</h2>
+                    <div class="metric-value">{{ carbon_drift }}</div>
+                    <p class="metric-desc">Tracks variation from your baseline behavior to catch spikes in carbon intensity.</p>
+                </div>
+            </div>
+
+            <div class="insight-block">
+                <h2>🔮 Emission Forecast Engine</h2>
+                <p class="insight-text">
+                    Predicted Monthly Carbon Load under current operation parameters: 
+                    <strong>{{ future_emission }} kg CO₂</strong>.
+                </p>
+            </div>
+        </section>
+
+        <!-- Inputs and Recommendations Panel -->
+        <section class="action-panel">
+            <div class="inputs-block">
+                <h2>⚙️ Sustainability System Inputs</h2>
+                <ul class="inputs-list">
+                    <li><span>Transport Mode:</span> <strong>{{ transport | capitalize }}</strong></li>
+                    <li><span>Distance Travelled:</span> <strong>{{ distance }} km/day</strong></li>
+                    <li><span>Electricity Usage:</span> <strong>{{ electricity }} units/day</strong></li>
+                    <li><span>Diet Habit:</span> <strong>{{ food | capitalize }}</strong></li>
+                </ul>
+            </div>
+
+            <div class="recommendations-block">
+                <h2>🚀 Sustainability Optimization Plan</h2>
+                <ul class="recommendation-list">
+                    {% for recommendation in recommendations %}
+                    <li>{{ recommendation }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="dashboard-footer">
+        <a href="/" class="btn-secondary">← Run New Simulation</a>
+    </footer>
+</div>
+
+</body>
+</html>

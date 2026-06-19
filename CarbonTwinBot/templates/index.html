@@ -1,60 +1,69 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>CarbonTwin X</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarbonTwinBot - Personal Sustainability Digital Twin</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
 <div class="container">
+    <header class="home-header">
+        <h1>🌍 CarbonTwinBot</h1>
+        <p class="tagline">
+            Industry 4.0 Inspired Personal Sustainability Digital Twin
+        </p>
+    </header>
 
-    <h1>🌍 CarbonTwin X</h1>
+    <form action="/analyze" method="POST" class="simulation-form">
+        <div class="form-group">
+            <label for="transport">Transport Mode</label>
+            <select name="transport" id="transport" required>
+                <option value="car">Car (Internal Combustion Engine)</option>
+                <option value="bus">Bus (Public Transit)</option>
+                <option value="bike">Bike (Two-wheeler Motorized)</option>
+                <option value="cycle">Cycle (Zero Emission)</option>
+            </select>
+        </div>
 
-    <p class="tagline">
-        Industry 4.0 Inspired Personal Sustainability Digital Twin
-    </p>
+        <div class="form-group">
+            <label for="distance">Distance Travelled (km/day)</label>
+            <input
+                type="number"
+                name="distance"
+                id="distance"
+                min="0"
+                placeholder="e.g. 15"
+                required
+            >
+        </div>
 
-    <form action="/analyze" method="POST">
+        <div class="form-group">
+            <label for="electricity">Electricity Usage (units/day)</label>
+            <input
+                type="number"
+                name="electricity"
+                id="electricity"
+                min="0"
+                placeholder="e.g. 10"
+                required
+            >
+        </div>
 
-        <label>Transport Mode</label>
+        <div class="form-group">
+            <label for="food">Dietary & Lifestyle Habit</label>
+            <select name="food" id="food" required>
+                <option value="vegetarian">Vegetarian</option>
+                <option value="nonveg">Non-Vegetarian</option>
+            </select>
+        </div>
 
-        <select name="transport">
-            <option value="car">Car</option>
-            <option value="bus">Bus</option>
-            <option value="bike">Bike</option>
-            <option value="cycle">Cycle</option>
-        </select>
-
-        <label>Distance Travelled (km/day)</label>
-
-        <input
-            type="number"
-            name="distance"
-            required
-        >
-
-        <label>Electricity Usage (units/day)</label>
-
-        <input
-            type="number"
-            name="electricity"
-            required
-        >
-
-        <label>Food Habit</label>
-
-        <select name="food">
-            <option value="vegetarian">Vegetarian</option>
-            <option value="nonveg">Non-Vegetarian</option>
-        </select>
-
-        <button type="submit">
+        <button type="submit" class="btn-primary">
             Launch Digital Twin Simulation
         </button>
-
     </form>
-
 </div>
 
 </body>
