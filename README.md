@@ -1,4 +1,4 @@
-# CarbonTwin X
+# CarbonTwinBot
 
 ## Industry 4.0 Inspired Personal Sustainability Digital Twin
 
@@ -10,7 +10,7 @@ Design a solution that helps individuals understand, track, and reduce their car
 
 ## Solution Overview
 
-CarbonTwin X applies Digital Twin principles from Smart Manufacturing to personal sustainability.
+CarbonTwinBot applies Digital Twin principles from Smart Manufacturing to personal sustainability.
 
 Instead of acting as a traditional carbon calculator, the system creates a virtual sustainability twin of an individual and continuously evaluates:
 
@@ -58,7 +58,7 @@ Provides prioritized actions to reduce carbon footprint.
 
 ## Innovation
 
-CarbonTwin X adapts concepts from:
+CarbonTwinBot adapts concepts from:
 
 * Digital Twins
 * Industry 4.0
